@@ -19,6 +19,7 @@ params:
   description: "Little projects and uncomplicated write-ups"
   keywords: [Blog, Portfolio]
   author: Maurizio Branca
+  mainSections: [posts]
   # author: ["Me", "You"] # multiple authors
   # images: ["<link or path of image for opengraph, twitter-cards>"]
   DateFormat: "January 2, 2006"
@@ -116,6 +117,10 @@ menu:
       name: TILs
       url: /tils/
       weight: 20
+    - identifier: commonplace
+      name: Commonplace
+      url: /commonplace/
+      weight: 25
     - identifier: tags
       name: Tags
       url: /tags/

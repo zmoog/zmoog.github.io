@@ -1,0 +1,22 @@
+{{- define "main" }}
+<header class="page-header">
+  <h1>{{ .Title }}</h1>
+  {{- with .Description }}
+  <p class="post-description">{{ . }}</p>
+  {{- end }}
+</header>
+
+{{- range .RegularPages }}
+<article class="post-entry">
+  <header class="entry-header">
+    <h2><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></h2>
+  </header>
+  {{- with .Summary }}
+  <div class="entry-content"><p>{{ . | plainify | htmlUnescape }}</p></div>
+  {{- end }}
+  {{- with .Params.speaker }}
+  <footer class="entry-footer">— {{ . }}</footer>
+  {{- end }}
+</article>
+{{- end }}
+{{- end }}
