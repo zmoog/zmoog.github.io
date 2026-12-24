@@ -12,7 +12,7 @@ git submodule update --init --recursive
 hugo serve
 ```
 
-## Commonplace entries
+## Log entries
 
 Add a Markdown file in `content/commonplace/`. The filename becomes the entry's
 permalink slug. Set `title`, `date`, `summary` (a short excerpt for the index),

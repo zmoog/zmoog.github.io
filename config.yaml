@@ -118,7 +118,7 @@ menu:
       url: /tils/
       weight: 20
     - identifier: commonplace
-      name: Commonplace
+      name: Log
       url: /commonplace/
       weight: 25
     - identifier: tags
